@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/anthony-spruyt/mcp-header-proxy/compare/v1.0.5...v1.0.6) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update container image gcr.io/distroless/static to 8ce6dd8 ([#49](https://github.com/anthony-spruyt/mcp-header-proxy/issues/49)) ([9e8a6ac](https://github.com/anthony-spruyt/mcp-header-proxy/commit/9e8a6ac83cb813088363f3fa7aa3991c81b679f4))
+
 ## [1.0.5](https://github.com/anthony-spruyt/mcp-header-proxy/compare/v1.0.4...v1.0.5) (2026-11-24)
 
 
